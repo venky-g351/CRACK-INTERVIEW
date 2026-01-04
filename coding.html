@@ -1,0 +1,872 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Java Topics</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f8f8;
+        }
+        nav {
+            background-color: #C0EBDA;
+            padding: 20px;
+            width: 250px;
+            float: left;
+            height: 100vh;
+            overflow-y: auto;
+            position: fixed;
+        }
+        .hed{
+            text-align: center;
+            top: 10px;
+        }
+         
+
+        nav ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        nav ul li {
+            margin: 10px 0;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: black;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #04AA6D;
+        }
+
+       main {
+            margin-left: 270px;
+            padding: 50px 20px 20px 20px; 
+        }
+
+
+        section {
+            background-color: white;
+            margin-bottom: 20px;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0px 2px 5px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #333;
+        }
+
+        code {
+            background-color: #f4f4f4;
+            padding: 2px 5px;
+            border-radius: 4px;
+            font-family: monospace;
+        }
+
+        pre {
+            background-color: #f4f4f4;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+
+        .interview-questions {
+            background-color: #eaf7ff;
+            padding: 10px;
+            border-left: 4px solid #2196F3;
+            margin-top: 10px;
+        }
+
+        button {
+            margin-top: 20px;
+            background-color: #CF5EE6;
+            border: none;
+            border-radius: 4px;
+            padding: 10px 20px;
+            cursor: pointer;
+            position: fixed;
+            top:89%;
+            right: 13px;
+        }
+
+        button a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        button:hover {
+            background-color: #9b3ebc;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+
+    </style>
+</head>
+<body>
+     
+
+    <nav>
+         
+        <h3>Topics</h3>
+        <ul class="menu">
+            <li><a href="#variables">Variables and Data Types</a></li>
+            <li><a href="#operators">Operators</a></li>
+            <li><a href="#control">Control Structures</a></li>
+            <li><a href="#methods">Methods</a></li>
+            <li><a href="#arrays">Arrays</a></li>
+            <li><a href="#classes">Classes and Objects</a></li>
+            <li><a href="#inheritance">Inheritance</a></li>
+            <li><a href="#polymorphism">Polymorphism</a></li>
+            <li><a href="#encapsulation">Encapsulation</a></li>
+            <li><a href="#abstraction">Abstraction</a></li>
+            <li><a href="#interfaces">Interfaces</a></li>
+            <li><a href="#exceptions">Exception Handling</a></li>
+            <li><a href="#multithreading">Multithreading</a></li>
+            <li><a href="#collections">Collections Framework</a></li>
+            <li><a href="#generics">Generics</a></li>
+            <li><a href="#java8">Java 8 Features</a></li>
+            <li><a href="#jdbc">JDBC</a></li>
+            <li><a href="#servlet">Servlet</a></li>
+            <li><a href="#jsp">JSP</a></li>
+            <li><a href="#spring">Spring Framework</a></li>
+            <li><a href="#hibernate">Hibernate</a></li>
+            <li><a href="#javaee">Java EE</a></li>
+            <li><a href="#microservices">Microservices Architecture</a></li>
+            <li><a href="#rest">RESTful Web Services</a></li>
+            <li><a href="#soap">SOAP Web Services</a></li>
+            <li><a href="#javafx">JavaFX</a></li>
+            <li><a href="#javabeans">JavaBeans</a></li>
+            <li><a href="#designpatterns">Java Design Patterns</a></li>
+            <li><a href="#bestpractices">Java Best Practices</a></li>
+            <li><a href="#security">Java Security</a></li>
+            <li><a href="#performance">Java Performance Optimization</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2 class="hed">Java</h2>
+        <!-- Example Topic Template -->
+        <section id="variables">
+            <h2>Variables and Data Types</h2>
+            <p><strong>Definition:</strong> Variables store data in memory; data types define the type of data.</p>
+            <p><strong>Syntax:</strong></p>
+            <pre>dataType variableName = value;</pre>
+            <p><strong>Example:</strong></p>
+            <pre>
+int age = 25;
+double salary = 55000.50;
+char grade = 'A';
+String name = "John";
+boolean isActive = true;
+            </pre>
+            <div class="interview-questions">
+                <h3>Interview Q&A:</h3>
+                <p><strong>Q:</strong> What are primitive types?<br>
+                   <strong>A:</strong> byte, short, int, long, float, double, char, boolean.</p>
+                <p><strong>Q:</strong> Difference between int and Integer?<br>
+                   <strong>A:</strong> int is primitive, Integer is a wrapper class.</p>
+            </div>
+        </section>
+
+        <section id="operators">
+            <h2>Operators</h2>
+            <p><strong>Definition:</strong> Operators perform operations on variables or values.</p>
+            <p><strong>Types:</strong> Arithmetic, Relational, Logical, Assignment, Unary, Ternary.</p>
+            <p><strong>Example:</strong></p>
+            <pre>
+int a = 10, b = 5;
+int sum = a + b;
+boolean result = (a > b) && (b > 0);
+int max = (a > b) ? a : b;
+            </pre>
+            <div class="interview-questions">
+                <h3>Interview Q&A:</h3>
+                <p><strong>Q:</strong> Difference between &amp; and &&?<br>
+                   <strong>A:</strong> &amp; evaluates both sides always, && short-circuits if first is false.</p>
+                <p><strong>Q:</strong> == vs equals()?<br>
+                   <strong>A:</strong> == compares references, equals() compares object content.</p>
+            </div>
+        </section>
+
+        <section id="control">
+            <h2>Control Structures (if-else, switch, loops)</h2>
+            <p><strong>Definition:</strong> Allows conditional execution and repetition of code.</p>
+            <p><strong>Syntax (if-else):</strong></p>
+            <pre>
+if(condition) {
+    // code if true
+} else {
+    // code if false
+}
+            </pre>
+            <p><strong>Example:</strong></p>
+            <pre>
+int number = 10;
+if(number % 2 == 0){
+    System.out.println("Even");
+}else{
+    System.out.println("Odd");
+}
+            </pre>
+            <div class="interview-questions">
+                <h3>Interview Q&A:</h3>
+                <p><strong>Q:</strong> Difference between while and do-while?<br>
+                   <strong>A:</strong> while checks first, do-while executes once before checking.</p>
+                <p><strong>Q:</strong> Can switch work with Strings?<br>
+                   <strong>A:</strong> Yes, since Java 7.</p>
+            </div>
+        </section>
+
+         <!-- Methods -->
+<section id="methods">
+    <h2>Methods</h2>
+    <p><strong>Definition:</strong> Methods are blocks of code that perform a specific task and can be called multiple times.</p>
+    <p><strong>Syntax:</strong></p>
+    <pre>
+returnType methodName(parameters) {
+    // method body
+}
+    </pre>
+    <p><strong>Example:</strong></p>
+    <pre>
+public int add(int a, int b) {
+    return a + b;
+}
+int sum = add(5, 10);
+    </pre>
+    <div class="interview-questions">
+        <h3>Interview Q&A:</h3>
+        <p><strong>Q:</strong> Difference between void and non-void methods?<br>
+           <strong>A:</strong> void methods do not return values; non-void methods return a value.</p>
+        <p><strong>Q:</strong> Can methods be overloaded?<br>
+           <strong>A:</strong> Yes, if they have the same name but different parameters.</p>
+    </div>
+</section>
+
+<!-- Arrays -->
+<section id="arrays">
+    <h2>Arrays</h2>
+    <p><strong>Definition:</strong> Arrays are containers that store multiple values of the same type in a single variable.</p>
+    <p><strong>Syntax:</strong></p>
+    <pre>
+dataType[] arrayName = new dataType[size];
+    </pre>
+    <p><strong>Example:</strong></p>
+    <pre>
+int[] numbers = {1, 2, 3, 4, 5};
+System.out.println(numbers[0]); // Output: 1
+    </pre>
+    <div class="interview-questions">
+        <h3>Interview Q&A:</h3>
+        <p><strong>Q:</strong> Difference between arrays and ArrayList?<br>
+           <strong>A:</strong> Arrays have fixed size; ArrayList can grow dynamically.</p>
+        <p><strong>Q:</strong> Can an array hold multiple data types?<br>
+           <strong>A:</strong> No, arrays are type-specific.</p>
+    </div>
+</section>
+
+<!-- Classes and Objects -->
+<section id="classes">
+    <h2>Classes and Objects</h2>
+    <p><strong>Definition:</strong> A class is a blueprint for objects; objects are instances of classes.</p>
+    <p><strong>Syntax:</strong></p>
+    <pre>
+class ClassName {
+    // fields
+    // methods
+}
+ClassName obj = new ClassName();
+    </pre>
+    <p><strong>Example:</strong></p>
+    <pre>
+class Person {
+    String name;
+    int age;
+}
+Person p = new Person();
+p.name = "John";
+p.age = 25;
+    </pre>
+    <div class="interview-questions">
+        <h3>Interview Q&A:</h3>
+        <p><strong>Q:</strong> Difference between class and object?<br>
+           <strong>A:</strong> Class is blueprint; object is instance of class.</p>
+        <p><strong>Q:</strong> Can multiple objects share same class?<br>
+           <strong>A:</strong> Yes, a class can have multiple objects.</p>
+    </div>
+</section>
+
+<!-- Inheritance -->
+<section id="inheritance">
+    <h2>Inheritance</h2>
+    <p><strong>Definition:</strong> Inheritance allows one class to acquire properties and methods of another class.</p>
+    <p><strong>Syntax:</strong></p>
+    <pre>
+class Parent {
+    // parent fields and methods
+}
+class Child extends Parent {
+    // child fields and methods
+}
+    </pre>
+    <p><strong>Example:</strong></p>
+    <pre>
+class Animal {
+    void eat() { System.out.println("Eating"); }
+}
+class Dog extends Animal {
+    void bark() { System.out.println("Barking"); }
+}
+Dog d = new Dog();
+d.eat(); // Inherited method
+d.bark();
+    </pre>
+    <div class="interview-questions">
+        <h3>Interview Q&A:</h3>
+        <p><strong>Q:</strong> Types of inheritance in Java?<br>
+           <strong>A:</strong> Single, Multilevel, Hierarchical, Hybrid (multiple inheritance via interfaces).</p>
+        <p><strong>Q:</strong> Can constructors be inherited?<br>
+           <strong>A:</strong> No, but super() can be used to call parent constructor.</p>
+    </div>
+</section>
+
+<!-- Polymorphism -->
+<section id="polymorphism">
+    <h2>Polymorphism</h2>
+    <p><strong>Definition:</strong> Polymorphism allows an object to take multiple forms.</p>
+    <p><strong>Types:</strong> Compile-time (method overloading) and Run-time (method overriding).</p>
+    <p><strong>Example (Overloading):</strong></p>
+    <pre>
+int sum(int a, int b) { return a + b; }
+double sum(double a, double b) { return a + b; }
+    </pre>
+    <p><strong>Example (Overriding):</strong></p>
+    <pre>
+class Animal { void sound() { System.out.println("Animal sound"); } }
+class Dog extends Animal { void sound() { System.out.println("Bark"); } }
+    </pre>
+    <div class="interview-questions">
+        <h3>Interview Q&A:</h3>
+        <p><strong>Q:</strong> Difference between overloading and overriding?<br>
+           <strong>A:</strong> Overloading: same method name, different parameters; Overriding: same method, same parameters, subclass provides implementation.</p>
+    </div>
+</section>
+
+<!-- Encapsulation -->
+<section id="encapsulation">
+    <h2>Encapsulation</h2>
+    <p><strong>Definition:</strong> Encapsulation is wrapping data (fields) and methods into a single unit and controlling access via getters/setters.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+class Person {
+    private String name;
+    public String getName() { return name; }
+    public void setName(String name) { this.name = name; }
+}
+    </pre>
+    <div class="interview-questions">
+        <h3>Interview Q&A:</h3>
+        <p><strong>Q:</strong> Why use encapsulation?<br>
+           <strong>A:</strong> To protect data, improve maintainability, and control access.</p>
+    </div>
+</section>
+
+<!-- Abstraction -->
+<section id="abstraction">
+    <h2>Abstraction</h2>
+    <p><strong>Definition:</strong> Abstraction hides implementation details and shows only functionality to the user.</p>
+    <p><strong>Syntax:</strong></p>
+    <pre>
+abstract class Shape {
+    abstract void draw();
+}
+    </pre>
+    <p><strong>Example:</strong></p>
+    <pre>
+class Circle extends Shape {
+    void draw() { System.out.println("Drawing Circle"); }
+}
+    </pre>
+    <div class="interview-questions">
+        <h3>Interview Q&A:</h3>
+        <p><strong>Q:</strong> Difference between abstract class and interface?<br>
+           <strong>A:</strong> Abstract class can have concrete and abstract methods; Interface has abstract methods (before Java 8) and constants.</p>
+    </div>
+</section>
+
+<!-- Interfaces -->
+<section id="interfaces">
+    <h2>Interfaces</h2>
+    <p><strong>Definition:</strong> Interface is a contract specifying methods a class must implement.</p>
+    <p><strong>Syntax:</strong></p>
+    <pre>
+interface Vehicle {
+    void start();
+}
+class Car implements Vehicle {
+    public void start() { System.out.println("Car starts"); }
+}
+    </pre>
+    <div class="interview-questions">
+        <h3>Interview Q&A:</h3>
+        <p><strong>Q:</strong> Can a class implement multiple interfaces?<br>
+           <strong>A:</strong> Yes, multiple inheritance via interfaces is allowed.</p>
+    </div>
+</section>
+
+<!-- Exception Handling -->
+<section id="exceptions">
+    <h2>Exception Handling</h2>
+    <p><strong>Definition:</strong> Mechanism to handle runtime errors to maintain normal flow of program.</p>
+    <p><strong>Syntax:</strong></p>
+    <pre>
+try {
+    // code that may throw exception
+} catch(Exception e) {
+    // handle exception
+} finally {
+    // optional block executed always
+}
+    </pre>
+    <p><strong>Example:</strong></p>
+    <pre>
+try {
+    int result = 10/0;
+} catch(ArithmeticException e) {
+    System.out.println("Cannot divide by zero");
+} finally {
+    System.out.println("Execution complete");
+}
+    </pre>
+    <div class="interview-questions">
+        <h3>Interview Q&A:</h3>
+        <p><strong>Q:</strong> Difference between checked and unchecked exceptions?<br>
+           <strong>A:</strong> Checked exceptions are checked at compile time; unchecked are runtime exceptions.</p>
+    </div>
+</section>
+
+<!-- Multithreading -->
+<section id="multithreading">
+    <h2>Multithreading</h2>
+    <p><strong>Definition:</strong> Ability to run multiple threads simultaneously to achieve parallelism.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+class MyThread extends Thread {
+    public void run() { System.out.println("Thread running"); }
+}
+MyThread t = new MyThread();
+t.start();
+    </pre>
+    <div class="interview-questions">
+        <h3>Interview Q&A:</h3>
+        <p><strong>Q:</strong> Difference between Thread and Runnable?<br>
+           <strong>A:</strong> Thread is a class; Runnable is an interface to implement run() method.</p>
+    </div>
+</section>
+
+<!-- Collections Framework -->
+<section id="collections">
+    <h2>Collections Framework</h2>
+    <p><strong>Definition:</strong> A set of classes and interfaces to store and manipulate groups of objects.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+import java.util.ArrayList;
+ArrayList<String> list = new ArrayList<>();
+list.add("Java");
+list.add("Python");
+System.out.println(list);
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between List, Set, and Map?<br>
+           <strong>A:</strong> List allows duplicates, Set does not, Map stores key-value pairs.</p>
+    </div>
+</section>
+
+<!-- Generics -->
+<section id="generics">
+    <h2>Generics</h2>
+    <p><strong>Definition:</strong> Generics allow classes, interfaces, and methods to operate on objects of various types while providing compile-time type safety.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+ArrayList<Integer> numbers = new ArrayList<>();
+numbers.add(10);
+numbers.add(20);
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Why use generics?<br>
+           <strong>A:</strong> To ensure type safety and avoid ClassCastException.</p>
+    </div>
+</section>
+
+<!-- Java 8 Features -->
+<section id="java8">
+    <h2>Java 8 Features (Lambda, Stream API)</h2>
+    <p><strong>Definition:</strong> Java 8 introduced Lambda expressions, Stream API, new Date/Time API, and default methods in interfaces.</p>
+    <p><strong>Example (Lambda):</strong></p>
+    <pre>
+List<Integer> nums = Arrays.asList(1,2,3);
+nums.forEach(n -> System.out.println(n));
+    </pre>
+    <p><strong>Example (Stream):</strong></p>
+    <pre>
+List<Integer> nums = Arrays.asList(1,2,3,4);
+nums.stream().filter(n -> n%2==0).forEach(System.out::println);
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between Stream and Collection?<br>
+           <strong>A:</strong> Collection stores data; Stream processes data with functional operations.</p>
+    </div>
+</section>
+
+<!-- JDBC -->
+<section id="jdbc">
+    <h2>JDBC (Java Database Connectivity)</h2>
+    <p><strong>Definition:</strong> API to connect and execute queries with databases.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+Connection con = DriverManager.getConnection(url, user, pass);
+Statement stmt = con.createStatement();
+ResultSet rs = stmt.executeQuery("SELECT * FROM users");
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between Statement and PreparedStatement?<br>
+           <strong>A:</strong> PreparedStatement is precompiled and prevents SQL injection.</p>
+    </div>
+</section>
+
+<!-- Servlet -->
+<section id="servlet">
+    <h2>Servlet</h2>
+    <p><strong>Definition:</strong> Java program that runs on a server to handle requests and responses.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+public class HelloServlet extends HttpServlet {
+    protected void doGet(HttpServletRequest request, HttpServletResponse response)
+        throws ServletException, IOException {
+        response.getWriter().println("Hello Servlet");
+    }
+}
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between GET and POST in servlets?<br>
+           <strong>A:</strong> GET appends parameters in URL; POST sends parameters in request body.</p>
+    </div>
+</section>
+
+<!-- JSP -->
+<section id="jsp">
+    <h2>JSP (Java Server Pages)</h2>
+    <p><strong>Definition:</strong> JSP is used to create dynamic web content using HTML and Java code.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+&lt;% String name = "John"; %&gt;
+Hello, &lt;%= name %&gt;!
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between JSP and Servlet?<br>
+           <strong>A:</strong> Servlet is Java code; JSP is HTML with embedded Java code.</p>
+    </div>
+</section>
+
+<!-- Spring Framework -->
+<section id="spring">
+    <h2>Spring Framework</h2>
+    <p><strong>Definition:</strong> Framework for building enterprise-level Java applications with features like Dependency Injection, AOP, and MVC.</p>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> What is Dependency Injection?<br>
+           <strong>A:</strong> Design pattern to inject dependencies rather than creating them manually.</p>
+    </div>
+</section>
+
+<!-- Hibernate -->
+<section id="hibernate">
+    <h2>Hibernate</h2>
+    <p><strong>Definition:</strong> ORM framework to map Java objects to database tables.</p>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between Hibernate and JDBC?<br>
+           <strong>A:</strong> Hibernate is ORM (object-relational mapping); JDBC is low-level API.</p>
+    </div>
+</section>
+
+<!-- Java EE -->
+<section id="javaee">
+    <h2>Java EE (Enterprise Edition)</h2>
+    <p><strong>Definition:</strong> Platform for developing large-scale, distributed, and multi-tier enterprise applications.</p>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Components of Java EE?<br>
+           <strong>A:</strong> Servlets, JSP, EJB, JMS, JPA, Web Services.</p>
+    </div>
+</section>
+
+<!-- Microservices Architecture -->
+<section id="microservices">
+    <h2>Microservices Architecture</h2>
+    <p><strong>Definition:</strong> Design approach where an application is built as a collection of loosely coupled, independent services.</p>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between Monolithic and Microservices?<br>
+           <strong>A:</strong> Monolithic is a single deployable unit; Microservices have multiple smaller services.</p>
+    </div>
+</section>
+
+<!-- RESTful Web Services -->
+<section id="rest">
+    <h2>RESTful Web Services</h2>
+    <p><strong>Definition:</strong> Web services following REST architecture using HTTP methods.</p>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between REST and SOAP?<br>
+           <strong>A:</strong> REST is lightweight, stateless, uses JSON/XML; SOAP is protocol-based, heavier, XML only.</p>
+    </div>
+</section>
+
+<!-- SOAP Web Services -->
+<section id="soap">
+    <h2>SOAP Web Services</h2>
+    <p><strong>Definition:</strong> Protocol-based web services using XML messages over HTTP/SMTP.</p>
+</section>
+
+<!-- JavaFX -->
+<section id="javafx">
+    <h2>JavaFX</h2>
+    <p><strong>Definition:</strong> Java library to build rich desktop GUI applications.</p>
+</section>
+
+<!-- JavaBeans -->
+<section id="javabeans">
+    <h2>JavaBeans</h2>
+    <p><strong>Definition:</strong> Reusable Java components with properties, getters, setters, and no-arg constructor.</p>
+</section>
+
+<!-- Java Design Patterns -->
+<section id="designpatterns">
+    <h2>Java Design Patterns</h2>
+    <p><strong>Definition:</strong> Reusable solutions for common software design problems (Singleton, Factory, Observer, etc.).</p>
+</section>
+
+<!-- Java Best Practices -->
+<section id="bestpractices">
+    <h2>Java Best Practices</h2>
+    <p><strong>Definition:</strong> Guidelines for writing clean, efficient, maintainable Java code.</p>
+</section>
+
+<!-- Java Security -->
+<section id="security">
+    <h2>Java Security</h2>
+    <p><strong>Definition:</strong> Mechanisms for authentication, authorization, encryption, and secure coding practices.</p>
+</section>
+
+<!-- Java Performance Optimization -->
+<section id="performance">
+    <h2>Java Performance Optimization</h2>
+    <p><strong>Definition:</strong> Techniques to improve speed, memory, and responsiveness of Java applications (profiling, caching, GC tuning).</p>
+</section>
+<!-- Collections Framework -->
+<section id="collections">
+    <h2>Collections Framework</h2>
+    <p><strong>Definition:</strong> A set of classes and interfaces to store and manipulate groups of objects.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+import java.util.ArrayList;
+ArrayList<String> list = new ArrayList<>();
+list.add("Java");
+list.add("Python");
+System.out.println(list);
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between List, Set, and Map?<br>
+           <strong>A:</strong> List allows duplicates, Set does not, Map stores key-value pairs.</p>
+    </div>
+</section>
+
+<!-- Generics -->
+<section id="generics">
+    <h2>Generics</h2>
+    <p><strong>Definition:</strong> Generics allow classes, interfaces, and methods to operate on objects of various types while providing compile-time type safety.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+ArrayList<Integer> numbers = new ArrayList<>();
+numbers.add(10);
+numbers.add(20);
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Why use generics?<br>
+           <strong>A:</strong> To ensure type safety and avoid ClassCastException.</p>
+    </div>
+</section>
+
+<!-- Java 8 Features -->
+<section id="java8">
+    <h2>Java 8 Features (Lambda, Stream API)</h2>
+    <p><strong>Definition:</strong> Java 8 introduced Lambda expressions, Stream API, new Date/Time API, and default methods in interfaces.</p>
+    <p><strong>Example (Lambda):</strong></p>
+    <pre>
+List<Integer> nums = Arrays.asList(1,2,3);
+nums.forEach(n -> System.out.println(n));
+    </pre>
+    <p><strong>Example (Stream):</strong></p>
+    <pre>
+List<Integer> nums = Arrays.asList(1,2,3,4);
+nums.stream().filter(n -> n%2==0).forEach(System.out::println);
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between Stream and Collection?<br>
+           <strong>A:</strong> Collection stores data; Stream processes data with functional operations.</p>
+    </div>
+</section>
+
+<!-- JDBC -->
+<section id="jdbc">
+    <h2>JDBC (Java Database Connectivity)</h2>
+    <p><strong>Definition:</strong> API to connect and execute queries with databases.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+Connection con = DriverManager.getConnection(url, user, pass);
+Statement stmt = con.createStatement();
+ResultSet rs = stmt.executeQuery("SELECT * FROM users");
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between Statement and PreparedStatement?<br>
+           <strong>A:</strong> PreparedStatement is precompiled and prevents SQL injection.</p>
+    </div>
+</section>
+
+<!-- Servlet -->
+<section id="servlet">
+    <h2>Servlet</h2>
+    <p><strong>Definition:</strong> Java program that runs on a server to handle requests and responses.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+public class HelloServlet extends HttpServlet {
+    protected void doGet(HttpServletRequest request, HttpServletResponse response)
+        throws ServletException, IOException {
+        response.getWriter().println("Hello Servlet");
+    }
+}
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between GET and POST in servlets?<br>
+           <strong>A:</strong> GET appends parameters in URL; POST sends parameters in request body.</p>
+    </div>
+</section>
+
+<!-- JSP -->
+<section id="jsp">
+    <h2>JSP (Java Server Pages)</h2>
+    <p><strong>Definition:</strong> JSP is used to create dynamic web content using HTML and Java code.</p>
+    <p><strong>Example:</strong></p>
+    <pre>
+&lt;% String name = "John"; %&gt;
+Hello, &lt;%= name %&gt;!
+    </pre>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between JSP and Servlet?<br>
+           <strong>A:</strong> Servlet is Java code; JSP is HTML with embedded Java code.</p>
+    </div>
+</section>
+
+<!-- Spring Framework -->
+<section id="spring">
+    <h2>Spring Framework</h2>
+    <p><strong>Definition:</strong> Framework for building enterprise-level Java applications with features like Dependency Injection, AOP, and MVC.</p>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> What is Dependency Injection?<br>
+           <strong>A:</strong> Design pattern to inject dependencies rather than creating them manually.</p>
+    </div>
+</section>
+
+<!-- Hibernate -->
+<section id="hibernate">
+    <h2>Hibernate</h2>
+    <p><strong>Definition:</strong> ORM framework to map Java objects to database tables.</p>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between Hibernate and JDBC?<br>
+           <strong>A:</strong> Hibernate is ORM (object-relational mapping); JDBC is low-level API.</p>
+    </div>
+</section>
+
+<!-- Java EE -->
+<section id="javaee">
+    <h2>Java EE (Enterprise Edition)</h2>
+    <p><strong>Definition:</strong> Platform for developing large-scale, distributed, and multi-tier enterprise applications.</p>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Components of Java EE?<br>
+           <strong>A:</strong> Servlets, JSP, EJB, JMS, JPA, Web Services.</p>
+    </div>
+</section>
+
+<!-- Microservices Architecture -->
+<section id="microservices">
+    <h2>Microservices Architecture</h2>
+    <p><strong>Definition:</strong> Design approach where an application is built as a collection of loosely coupled, independent services.</p>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between Monolithic and Microservices?<br>
+           <strong>A:</strong> Monolithic is a single deployable unit; Microservices have multiple smaller services.</p>
+    </div>
+</section>
+
+<!-- RESTful Web Services -->
+<section id="rest">
+    <h2>RESTful Web Services</h2>
+    <p><strong>Definition:</strong> Web services following REST architecture using HTTP methods.</p>
+    <div class="interview-questions">
+        <p><strong>Q:</strong> Difference between REST and SOAP?<br>
+           <strong>A:</strong> REST is lightweight, stateless, uses JSON/XML; SOAP is protocol-based, heavier, XML only.</p>
+    </div>
+</section>
+
+<!-- SOAP Web Services -->
+<section id="soap">
+    <h2>SOAP Web Services</h2>
+    <p><strong>Definition:</strong> Protocol-based web services using XML messages over HTTP/SMTP.</p>
+</section>
+
+<!-- JavaFX -->
+<section id="javafx">
+    <h2>JavaFX</h2>
+    <p><strong>Definition:</strong> Java library to build rich desktop GUI applications.</p>
+</section>
+
+<!-- JavaBeans -->
+<section id="javabeans">
+    <h2>JavaBeans</h2>
+    <p><strong>Definition:</strong> Reusable Java components with properties, getters, setters, and no-arg constructor.</p>
+</section>
+
+<!-- Java Design Patterns -->
+<section id="designpatterns">
+    <h2>Java Design Patterns</h2>
+    <p><strong>Definition:</strong> Reusable solutions for common software design problems (Singleton, Factory, Observer, etc.).</p>
+</section>
+
+<!-- Java Best Practices -->
+<section id="bestpractices">
+    <h2>Java Best Practices</h2>
+    <p><strong>Definition:</strong> Guidelines for writing clean, efficient, maintainable Java code.</p>
+</section>
+
+<!-- Java Security -->
+<section id="security">
+    <h2>Java Security</h2>
+    <p><strong>Definition:</strong> Mechanisms for authentication, authorization, encryption, and secure coding practices.</p>
+</section>
+
+<!-- Java Performance Optimization -->
+<section id="performance">
+    <h2>Java Performance Optimization</h2>
+    <p><strong>Definition:</strong> Techniques to improve speed, memory, and responsiveness of Java applications (profiling, caching, GC tuning).</p>
+</section>
+
+
+        <button><a href="main.html">Back</a></button>
+    </main>
+</body>
+</html>
